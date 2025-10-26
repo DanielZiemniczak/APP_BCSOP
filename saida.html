@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro de saída</title>
+  <link rel="stylesheet" href="saida.css">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+  <header class="logo">
+    <a href="index.html">
+      <img class="logo__bcseventos" src="LOGO-BCS.svg" alt="logo bcs">
+    </a>  
+  </header>
+  <main class="grupo-bloco__geral">
+  <div class="conteudo_cadastro">
+    <form id="saida-form">
+      <h1 class="conteudo_titulo-principal">REGISTRO DE SAÍDA</h1>
+      <input type="text" id="destino" placeholder="Destino" required />
+      <input type="text" id="responsavel" placeholder="Responsável" required />
+      <input type="date" id="data-saida" required />
+      <button type="submit">Avançar para seleção</button>
+    </form>
+  </div>
+  </main>
+
+  <footer class="menu">
+    <hr>
+    <nav class="menu-links">
+      <a href="grupos.html">Grupos</a>
+      <a href="novo_equipamento.html">Novo Cadastro</a>
+      <a href="saida.html">Registrar Saida</a>
+      <a href="index.html">Saír</a>
+    </nav>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf-autotable/3.5.25/jspdf.plugin.autotable.min.js"></script>
+  <script src="saida.js"></script>
+
+</body>
+</html>

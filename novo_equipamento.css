@@ -1,0 +1,82 @@
+  
+  :root{
+  --titulo-padrao:2rem;
+  --titulo-tablet:1.5rem;
+  --titulo-smartphone:1rem;
+
+  --font-boco_titulo:2rem;
+  --font-bloco_padrao:1.5rem;
+
+  --stardust-white: #E6E8E6;
+  --eclipse-black: #1B1B1B;
+  --astral-blue: #24476c;
+  --midnight-nav: #0a122a;
+  --color-black: #000000;
+  }
+
+/*CADASTRO DE NOVO EQUIPAMENTO*/
+.conteudo_cadastro {
+  padding: 0 0 12%;
+}
+
+#equip-form{
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  padding: 100px 0px 0px;
+  gap: 40px;
+  width: 100%;
+}
+#equip-form input{
+  width: 73.5%;
+  padding: 20px;
+  font-size: 40px;
+  border: none;
+  outline: none;
+  border-bottom: solid var(--eclipse-black);
+}
+#equip-form button {
+  width:80%;
+  padding: 20px;
+  font-size: 40px;
+  background-color: #0a122a;
+  opacity: 80%;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+#equip-form button:hover{
+  background-color:var(--eclipse-black);
+}
+
+.grupo-bloco__geral{
+  margin: 90px auto;
+  width: 50%;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px 0 0;
+}
+
+/* ============================
+   NOTEBOOKS E DESKTOPS
+=============================== */
+
+@media (min-width: 1025px) {
+  
+  #equip-form {
+    width: 90%;
+    padding: 100px 5% 0;
+  }
+  #equip-form input {
+    width: 90%;
+    padding: 15px 0 0 5px;
+    font-size: var(--font-bloco_padrao);
+  }
+  #equip-form button {
+    width: 90%;
+    padding: 15px 0px;
+    font-size: var(--font-bloco_padrao);
+  }
+}

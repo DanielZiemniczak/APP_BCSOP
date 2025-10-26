@@ -1,0 +1,99 @@
+
+ :root{
+  --titulo-padrao:2rem;
+  --titulo-tablet:1.5rem;
+  --titulo-smartphone:1rem;
+
+  --font-boco_titulo:2rem;
+  --font-bloco_padrao:1.5rem;
+
+  --stardust-white: #E6E8E6;
+  --eclipse-black: #1B1B1B;
+  --astral-blue: #24476c;
+  --midnight-nav: #0a122a;
+  --color-black: #000000;
+  }
+/* ============================
+   CADASTRO DE SAÍDA
+============================ */
+
+#saida-form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 100px 0 50px;
+  gap: 40px;
+  width: 100%;
+}
+
+#saida-form input {
+  width: 73.5%;
+  padding: 20px;
+  font-size: 40px;
+  border: none;
+  outline: none;
+  border-bottom: solid var(--eclipse-black);
+}
+
+#saida-form button {
+  width: 80%;
+  padding: 20px;
+  font-size: 40px;
+  background-color: #0a122a;
+  opacity: 0.8;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+#saida-form button:hover {
+  background-color: var(--eclipse-black);
+}
+
+/* ============================
+   REGISTRO DE SAÍDA
+============================ */
+.conteudo_cadastro {
+  padding: 0 0 20.7%;
+}
+
+.grupo-bloco legend {
+  background-color: var(--eclipse-black);
+  color: var(--stardust-white);
+  padding: 8px 12px;
+  font-size: 15px;
+  border-radius: 5px;
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.grupo-bloco legend:hover {
+  background-color: #1565c0;
+}
+/* ============================
+   NOTEBOOKS E DESKTOPS
+=============================== */
+@media (min-width: 1025px) {
+
+  #saida-form {
+  padding: 100px 5% 0;
+  width: 90%;
+}
+  #saida-form input {
+  width: 90%;
+  padding: 15px 0 0 5px;
+  font-size: var(--font-bloco_padrao);
+}
+  #saida-form button {
+  width: 90%;
+  padding: 15px 0 ;
+  font-size: var(--font-bloco_padrao);
+}
+
+
+
+}
+

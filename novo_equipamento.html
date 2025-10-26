@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro de Equipamentos</title>
+  <link rel="stylesheet" href="novo_equipamento.css">
+  <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <header class="logo">
+    <a href="index.html">
+      <img class="logo__bcseventos" src="LOGO-BCS.svg" alt="logo bcs">
+    </a>  
+  </header>
+
+  <main class="grupo-bloco__geral">
+    <div class="conteudo_cadastro">
+    <form id="equip-form">
+        <h2 class="conteudo_titulo-principal">NOVO CADASTRO</h2>
+        <input type="text" id="grupo" placeholder="Grupo" required>
+        <input type="text" id="nome" placeholder="Nome do equipamento" required>
+        <input type="text" id="codigo" placeholder="Código do equipamento" required>
+        <input type="number" id="valor" placeholder="Valor (R$)" required>
+        <button type="submit">Cadastrar</button>
+    </form>
+    </div>
+    </main>
+
+
+  <footer class="menu">
+  <hr>
+  <nav class="menu-links">
+    <a href="grupos.html">Grupos</a>
+    <a href="novo_equipamento.html">Novo Cadastro</a>
+    <a href="saida.html">Registrar Saida</a>
+    <a href="index.html">Sair</a>
+  </nav>
+</footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
